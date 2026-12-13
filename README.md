@@ -85,12 +85,22 @@ The documented system includes reports for equipment, game captains, games, memb
 
 ![Data output](screenshots/05_DATA_OUTPUT_PREMIUM.jpg)
 
+## Documentation
+
+- [Documentation index](documentation/README.md)
+- [Database architecture](documentation/DATABASE_ARCHITECTURE.md)
+- [Features and workflow](documentation/FEATURES_AND_WORKFLOW.md)
+- [Query, form and report catalog](documentation/QUERY_FORM_REPORT_CATALOG.md)
+- [Portfolio notes](documentation/PORTFOLIO_NOTES.md)
+
 ## Repository structure
 
 ```text
 maringo-sports-club-management-system/
 ├── README.md
+├── .gitignore
 ├── documentation/
+│   ├── README.md
 │   ├── DATABASE_ARCHITECTURE.md
 │   ├── FEATURES_AND_WORKFLOW.md
 │   ├── QUERY_FORM_REPORT_CATALOG.md
@@ -102,9 +112,12 @@ maringo-sports-club-management-system/
 │   ├── 04_QUERY_OUTPUTS_PREMIUM.jpg
 │   └── 05_DATA_OUTPUT_PREMIUM.jpg
 └── database/
-    ├── Maringo_Sports_Club_System.accdb
     └── README.md
 ```
+
+## Database artifact availability
+
+The project description refers to a Microsoft Access file named `Maringo_Sports_Club_System.accdb`. **That file is not currently included in this repository.** The public repository therefore provides the project overview, documentation and screenshot evidence, but not a runnable database download. See [`database/README.md`](database/README.md) for the current artifact status.
 
 ## Skills demonstrated
 
