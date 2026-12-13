@@ -13,7 +13,7 @@ This directory contains the written project documentation for the Maringo Sports
 
 ## Important artifact note
 
-The repository currently contains the README and screenshot assets at its root-level structure. The Microsoft Access .accdb file is not present in the repository's current tracked root listing. Therefore, this documentation describes the project based on the published project overview and screenshots; it does not claim that the database file can currently be downloaded from this repository.
+The repository contains the project README, supporting Markdown documentation and screenshot assets. The Microsoft Access .accdb database file is not present anywhere in the current tracked repository tree. Therefore, this documentation describes the project based on the published overview and screenshots; it does not claim that the database file can currently be downloaded from this repository.
 
 ## Documentation standard
 
